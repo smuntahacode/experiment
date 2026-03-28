@@ -1,0 +1,5 @@
+nav li {text-decoration: none;}
+nav li {list-style:none;
+display:inline;
+margin-right: 15px;}
+nav li:hover a {color: rgb(42, 168, 177);}
